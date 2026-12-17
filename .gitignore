@@ -1,0 +1,31 @@
+# Python & Virtual Environments
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+
+# Environment Secrets
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Local SQLite database (auto-created & seeded by backend/database/init_db.py)
+database/*.db
+database/*.sqlite*
+*.db
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

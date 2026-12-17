@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f4f9fe;
+    color: #0f172a;
+  }
+}
+
+@layer components {
+  .saheli-card {
+    @apply bg-white rounded-2xl border border-slate-100 shadow-sm;
+  }
+  .saheli-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-saheli-navy px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-saheli-blue focus:outline-none focus:ring-2 focus:ring-saheli-cyan disabled:opacity-60;
+  }
+  .saheli-btn-cyan {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-saheli-cyan px-4 py-2.5 text-sm font-semibold text-saheli-navy shadow-sm transition hover:brightness-95 focus:outline-none focus:ring-2 focus:ring-saheli-navy disabled:opacity-60;
+  }
+  .saheli-btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-saheli-cyan disabled:opacity-60;
+  }
+  .saheli-input {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-saheli-cyan focus:outline-none focus:ring-2 focus:ring-saheli-cyan/30;
+  }
+}
